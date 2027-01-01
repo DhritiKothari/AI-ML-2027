@@ -1,0 +1,14 @@
+# Personal directories
+College/
+Home/
+
+# macOS
+.DS_Store
+
+# Python environments and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
